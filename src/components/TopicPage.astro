@@ -24,6 +24,13 @@ const relatedResolved: { href: string; label: string }[] = Object.keys(registry)
     label: registry[s].title,
   }));
 
+if (slug === "pantai-kuta") {
+  relatedResolved.push({
+    href: en ? "/en/kuta-day-trips" : "/kuta-day-trips",
+    label: en ? "Routes around Kuta" : "Rute di sekitar Kuta",
+  });
+}
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [

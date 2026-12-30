@@ -1,0 +1,93 @@
+---
+const site = Astro.site ?? new URL('https://monumensd.com');
+const idUrl = new URL('/kuta-day-trips', site);
+const enUrl = new URL('/en/kuta-day-trips', site);
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Kuta day trips and walking map | 5 independent routes</title>
+<meta name="description" content="Choose one of five routes from Kuta. Compare travel times, beach access, admission and early return options."/>
+<link rel="canonical" href={enUrl.href}/>
+<link rel="alternate" hreflang="id" href={idUrl.href}/>
+<link rel="alternate" hreflang="en" href={enUrl.href}/>
+<link rel="alternate" hreflang="x-default" href={idUrl.href}/>
+<meta property="og:title" content="Kuta day trips and walking map"/>
+<meta property="og:description" content="Choose one of five routes from Kuta. Compare travel times, beach access, admission and early return options."/>
+<meta property="og:url" content={enUrl.href}/>
+</head>
+<body>
+<main>
+<header><a href="/en">Home</a> · <a lang="id" href="/kuta-day-trips">Bahasa Indonesia</a></header>
+<h1>Kuta day trips and walking map</h1>
+<p>Pick one direction from your base in central Kuta. Walking north saves time in traffic. Cross to Sanur for a quiet morning or save the rice terraces for a day with no other commitments.</p>
+<div class="key">
+<svg viewBox="0 0 330 605" role="img" aria-label="Five routes with north at the top">
+<rect width="330" height="605" fill="#d6e9e6"/>
+<path fill="#f2ebdb" d="M0 0H330V180Q299 224 309 353L211 399Q180 443 312 464L302 604H75Q42 549 119 486Q157 441 103 394L22 296L0 280Z"/>
+<g fill="#263931" font-size="14" text-anchor="middle">
+<path d="M295 65V25L287 41L295 36L303 41Z" stroke="currentColor"/><text x="295" y="83">North</text>
+<text x="200" y="42">Jatiluwih</text><text x="213" y="86">Mengwi</text><text x="49" y="151">Tanah Lot</text>
+<text x="170" y="189">Denpasar</text><text x="221" y="305">Sanur</text><text x="70" y="278">Seminyak</text>
+<text x="178" y="415" font-weight="bold">Kuta</text><text x="164" y="533">Nusa Dua</text>
+<polyline fill="none" stroke="#844721" stroke-width="4" stroke-dasharray="5 4" points="168,213 121,219 113,166"/><circle cx="168" cy="213" r="16" fill="#844721"/><text x="168" y="218" fill="white">A1</text><circle cx="121" cy="219" r="16" fill="#844721"/><text x="121" y="224" fill="white">A2</text><circle cx="113" cy="166" r="16" fill="#844721"/><text x="113" y="171" fill="white">A3</text>
+<polyline fill="none" stroke="#136553" stroke-width="4" stroke-dasharray="5 4" points="274,246 277,297 288,347"/><circle cx="274" cy="246" r="16" fill="#136553"/><text x="274" y="251" fill="white">B1</text><circle cx="277" cy="297" r="16" fill="#136553"/><text x="277" y="302" fill="white">B2</text><circle cx="288" cy="347" r="16" fill="#136553"/><text x="288" y="352" fill="white">B3</text>
+<polyline fill="none" stroke="#22598a" stroke-width="4" stroke-dasharray="5 4" points="129,410 101,355 66,306"/><circle cx="129" cy="410" r="16" fill="#22598a"/><text x="129" y="415" fill="white">C1</text><circle cx="101" cy="355" r="16" fill="#22598a"/><text x="101" y="360" fill="white">C2</text><circle cx="66" cy="306" r="16" fill="#22598a"/><text x="66" y="311" fill="white">C3</text>
+<polyline fill="none" stroke="#82375c" stroke-width="4" stroke-dasharray="5 4" points="229,475 240,521 263,568"/><circle cx="229" cy="475" r="16" fill="#82375c"/><text x="229" y="480" fill="white">D1</text><circle cx="240" cy="521" r="16" fill="#82375c"/><text x="240" y="526" fill="white">D2</text><circle cx="263" cy="568" r="16" fill="#82375c"/><text x="263" y="573" fill="white">D3</text>
+<polyline fill="none" stroke="#575c1c" stroke-width="4" stroke-dasharray="5 4" points="91,32 145,80 33,118"/><circle cx="91" cy="32" r="16" fill="#575c1c"/><text x="91" y="37" fill="white">E1</text><circle cx="145" cy="80" r="16" fill="#575c1c"/><text x="145" y="85" fill="white">E2</text><circle cx="33" cy="118" r="16" fill="#575c1c"/><text x="33" y="123" fill="white">E3</text>
+</g></svg>
+<nav id="routes"><strong>One route per day</strong>
+<a href="#A" style="color:#844721">A · Culture / Denpasar<br/>4–6 hours</a>
+<a href="#B" style="color:#136553">B · Ecology / Sanur<br/>3–5 hours</a>
+<a href="#C" style="color:#22598a">C · Coast / Kuta → Seminyak<br/>3–5 hours</a>
+<a href="#D" style="color:#82375c">D · Family / Nusa Dua<br/>5–7 hours</a>
+<a href="#E" style="color:#575c1c">E · Countryside / Tabanan · Mengwi<br/>9–12 hours</a>
+<small>Schematic only. Dashed lines show order, not navigable paths.</small></nav>
+</div>
+<p>Allow the first range in minutes for travel from Kuta or the previous stop and the second for the visit. Totals include breaks and return travel. Check traffic on the day. For a free self-guided walk, choose C and retrace the public route in daylight, allowing extra time for the walk back. Parking and services may cost extra.</p>
+<section id="A"><h2>A · Denpasar</h2><p>For city history enthusiasts. Check museum hours before arranging a ride. If closed, keep to the square and its edges.</p><h3>A1 · Museum Bali</h3><small>35–75 min travel · 60–90 min visit</small><p>Morning drive. Buy admission at the desk and pick one object whose motifs you can trace.</p>
+<h3>A2 · Lapangan Puputan Badung</h3><small>5–10 min travel · 25–40 min visit</small><p>Walk over late morning. Free when open. Study the edges of the square from the shade.</p>
+<h3>A3 · Patung Catur Muka</h3><small>5–10 min travel · 10–15 min visit</small><p>Walk to the north edge before lunch. View free from the pavement. Stay off the roundabout.</p><p><b>Drive back to Kuta · 35–80 min.</b> Allow for lunch downtown.</p><a href="https://denpasartourism.com/id/article/mengenal-bali-dari-museum-tertua">Museum Bali</a> · <a href="https://denpasartourism.com/id/destination/puputan-badung">Puputan</a> · <a href="https://denpasartourism.com/id/article/patung-catur-muka">Catur Muka</a></section>
+<section id="B"><h2>B · Sanur</h2><p>For shore watchers. Follow the landward path south. No tour or beach reservation needed. At high tide compare lines of washed-up leaves from dry ground.</p><h3>B1 · Pantai Segara Ayu</h3><small>35–70 min travel · 20–30 min visit</small><p>Morning drive. Notice where boats sit relative to wet sand and leave fishers room to work.</p>
+<h3>B2 · Pantai Sindhu</h3><small>5–15 min travel · 20–30 min visit</small><p>Walk in the morning. Look for water marks in the sand and leave shells in place.</p>
+<h3>B3 · Pantai Karang</h3><small>15–30 min travel · 25–40 min visit</small><p>Walk before the heat builds. Watch shallow water change colour from shore. Keep off seagrass.</p><p><b>Drive back to Kuta · 35–75 min.</b> If the path closes, finish at Sindhu. All three shores can be enjoyed without hiring equipment.</p><a href="https://ebooks.denpasartourism.com/pantai-segara-ayu/">Segara Ayu</a> · <a href="https://denpasartourism.com/en/article/pantai-sindhu">Sindhu</a> · <a href="https://denpasartourism.com/id/article/pantai-karang">Karang</a></section>
+<section id="C"><h2>C · Kuta → Seminyak</h2><p>For walkers. Start in the morning or early enough to finish before dark. Use public entrances without a package or advance booking.</p><h3>C1 · Pantai Kuta</h3><small>10–25 min travel · 20–30 min visit</small><p>Walk from central Kuta in the morning to the beach gate. Identify the exit before stepping onto sand.</p>
+<h3>C2 · Pantai Legian</h3><small>30–50 min travel · 20–35 min visit</small><p>Walk north while cool. Pause at the Padma access and check the tide.</p>
+<h3>C3 · Pantai Double Six</h3><small>20–35 min travel · 20–40 min visit</small><p>Continue on foot late morning if the way is dry. Find a pickup point on a public street.</p><p><b>Drive back to Kuta · 25–60 min.</b> If waves reach the back of the beach, exit early at Legian. Avoid shortcuts through hotels.</p><a href="https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/kuta">Kuta</a> · <a href="https://www.indonesia.travel/id/id/destination/bali-nusa-tenggara/bali/pantai-seminyak">Seminyak</a> · <a href="/en/pantai-kuta">Pantai Kuta</a></section>
+<section id="D"><h2>D · Nusa Dua</h2><p>For children who need breaks. Check museum hours and admission directly. Ask ahead about art classes.</p><h3>D1 · Museum Pasifika</h3><small>35–70 min travel · 45–75 min visit</small><p>Morning drive. Pay admission and ask children to find the same colour in two paintings.</p>
+<h3>D2 · Bali Collection</h3><small>5–15 min travel · 45–75 min visit</small><p>Walk over late morning. Rest without needing to shop. Budget separately for lunch.</p>
+<h3>D3 · Pantai Mengiat</h3><small>15–30 min travel · 30–45 min visit</small><p>Walk after lunch if shaded or take a short ride. Use public access without renting loungers.</p><p><b>Drive back to Kuta · 40–90 min.</b> Skip the beach in the heat. Agree on a pickup outside the shops.</p><a href="https://www.museum-pasifika.com/">Museum Pasifika</a> · <a href="https://itdc.co.id/destination/thenusadua">ITDC</a></section>
+<section id="E"><h2>E · Tabanan · Mengwi</h2><p>Allow a full day. Arrange a return car before leaving and agree on waiting charges. Each site has separate admission.</p><h3>E1 · Jatiluwih</h3><small>90–150 min travel · 75–105 min visit</small><p>Drive early to the rice terrace ticket office. Choose a short marked trail and yield to farmers.</p>
+<h3>E2 · Pura Taman Ayun</h3><small>60–90 min travel · 40–60 min visit</small><p>Drive to Mengwi late morning. Follow visitor boundaries and look at the moat from outside worship areas.</p>
+<h3>E3 · Tanah Lot</h3><small>40–75 min travel · 40–60 min visit</small><p>Afternoon drive. Use a mainland viewpoint open to visitors. Do not cross the water.</p><p><b>Drive back to Kuta · 60–120 min.</b> If lunch runs late or rain is heavy, return from Mengwi. Avoid flight days.</p><a href="https://jatiluwih.id/ticket-counter-service/">Jatiluwih</a> · <a href="https://www.indonesia.travel/id/en/destination/bali-nusa-tenggara/bali/pura-taman-ayun">Taman Ayun</a> · <a href="https://www.indonesia.travel/id/id/destination/bali-nusa-tenggara/bali/tanah-lot">Tanah Lot</a></section>
+<h2>Before leaving</h2>
+<p>In the rainy season favour museums and check BMKG forecasts. Observe local restrictions on Nyepi. Wear a sarong and sash where requested at temples and make way for ceremonies.</p>
+<p>Use official airport taxis. Save pickup points and copies of your passport, visa if required and insurance offline. Carry small rupiah notes for parking and ask before relying on cards. Arrange mobile data and a type C or F adapter. Check service charges before tipping.</p>
+<p>Follow Balawista lifeguards. A red flag means stay out of the water. Stay ashore if unsure or if there is no supervision. Keep children close and bags away from the roadside. Call 110 for police.</p>
+<p><a href="https://www.ngurahrai-airport.co.id/en/public-transport/index">Ngurah Rai</a> · <a href="https://www.bmkg.go.id/cuaca/prakiraan-cuaca/51.03">BMKG</a> · <a href="https://dispar.badungkab.go.id/berita/43664-survey-pengadaan-kebutuhan-balawista-di-kuta">Balawista</a> · <a href="https://tribratanews.bali.polri.go.id/layanan/call-center-110/">Polri</a> · <a href="https://www.smartraveller.gov.au/destinations/asia/indonesia">Smartraveller</a> · <a href="https://www.indonesia.travel/id/en/general-information/plugs-electricity">Indonesia Travel</a> · <a href="/en/keamanan-perjalanan-bali">Travel safety</a></p>
+<h2>Common questions</h2>
+<h3>Only two hours?</h3><p>Stay at Kuta Beach and leave enough time to walk back to your lodging.</p>
+<h3>Do I need a rental car?</h3><p>Start C on foot. For Sanur, arrange a drop at Segara Ayu and a pickup at Karang.</p>
+<h3>What works with children in rain?</h3><p>Choose the Nusa Dua museum and lunch. Wait indoors during thunderstorms.</p>
+<h3>Is the memorial on these routes?</h3><p>No. The memorial is a space for remembrance and paying respects.</p>
+<a href="#routes">↑ Choose a route</a>
+</main>
+</body>
+</html>
+<style>
+body{background:#faf8f2;color:#202e29;font:1.1rem/1.6 system-ui;margin:0}
+main{max-width:46rem;margin:auto;padding:2rem 5vw;overflow-wrap:anywhere}
+h1,h2{font:normal clamp(2rem,5vw,3.5rem)/1.12 Georgia,serif}
+h2{font-size:2rem}
+h3{margin-bottom:0}
+small{color:#475649}
+a{color:#185c58;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #aa4610}
+section,.key{border-top:1px solid #bebbb0;padding:1.5rem 0}
+.key{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem}
+svg{width:100%;max-width:23rem;margin:auto}
+nav a{display:block;padding:.7rem 0;font-weight:600}
+@media(max-width:620px){.key{grid-template-columns:1fr}}
+</style>

@@ -1,0 +1,93 @@
+---
+const site = Astro.site ?? new URL('https://monumensd.com');
+const idUrl = new URL('/kuta-day-trips', site);
+const enUrl = new URL('/en/kuta-day-trips', site);
+---
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Peta wisata Kuta dan sekitarnya | 5 rute mandiri</title>
+<meta name="description" content="Pilih satu dari lima rute dari Kuta. Bandingkan waktu perjalanan, akses pantai, tiket dan pilihan pulang lebih awal."/>
+<link rel="canonical" href={idUrl.href}/>
+<link rel="alternate" hreflang="id" href={idUrl.href}/>
+<link rel="alternate" hreflang="en" href={enUrl.href}/>
+<link rel="alternate" hreflang="x-default" href={idUrl.href}/>
+<meta property="og:title" content="Peta wisata Kuta dan sekitarnya"/>
+<meta property="og:description" content="Pilih satu dari lima rute dari Kuta. Bandingkan waktu perjalanan, akses pantai, tiket dan pilihan pulang lebih awal."/>
+<meta property="og:url" content={idUrl.href}/>
+</head>
+<body>
+<main>
+<header><a href="/">Beranda</a> · <a lang="en" href="/en/kuta-day-trips">English</a></header>
+<h1>Peta wisata Kuta dan sekitarnya</h1>
+<p>Pilih satu arah dari penginapan di pusat Kuta. Berjalan ke utara menghemat waktu di jalan. Menyeberang ke Sanur lebih cocok untuk pagi yang tenang. Simpan sawah untuk hari tanpa jadwal lain.</p>
+<div class="key">
+<svg viewBox="0 0 330 605" role="img" aria-label="Skema lima rute, utara di atas">
+<rect width="330" height="605" fill="#d6e9e6"/>
+<path fill="#f2ebdb" d="M0 0H330V180Q299 224 309 353L211 399Q180 443 312 464L302 604H75Q42 549 119 486Q157 441 103 394L22 296L0 280Z"/>
+<g fill="#263931" font-size="14" text-anchor="middle">
+<path d="M295 65V25L287 41L295 36L303 41Z" stroke="currentColor"/><text x="295" y="83">Utara</text>
+<text x="200" y="42">Jatiluwih</text><text x="213" y="86">Mengwi</text><text x="49" y="151">Tanah Lot</text>
+<text x="170" y="189">Denpasar</text><text x="221" y="305">Sanur</text><text x="70" y="278">Seminyak</text>
+<text x="178" y="415" font-weight="bold">Kuta</text><text x="164" y="533">Nusa Dua</text>
+<polyline fill="none" stroke="#844721" stroke-width="4" stroke-dasharray="5 4" points="168,213 121,219 113,166"/><circle cx="168" cy="213" r="16" fill="#844721"/><text x="168" y="218" fill="white">A1</text><circle cx="121" cy="219" r="16" fill="#844721"/><text x="121" y="224" fill="white">A2</text><circle cx="113" cy="166" r="16" fill="#844721"/><text x="113" y="171" fill="white">A3</text>
+<polyline fill="none" stroke="#136553" stroke-width="4" stroke-dasharray="5 4" points="274,246 277,297 288,347"/><circle cx="274" cy="246" r="16" fill="#136553"/><text x="274" y="251" fill="white">B1</text><circle cx="277" cy="297" r="16" fill="#136553"/><text x="277" y="302" fill="white">B2</text><circle cx="288" cy="347" r="16" fill="#136553"/><text x="288" y="352" fill="white">B3</text>
+<polyline fill="none" stroke="#22598a" stroke-width="4" stroke-dasharray="5 4" points="129,410 101,355 66,306"/><circle cx="129" cy="410" r="16" fill="#22598a"/><text x="129" y="415" fill="white">C1</text><circle cx="101" cy="355" r="16" fill="#22598a"/><text x="101" y="360" fill="white">C2</text><circle cx="66" cy="306" r="16" fill="#22598a"/><text x="66" y="311" fill="white">C3</text>
+<polyline fill="none" stroke="#82375c" stroke-width="4" stroke-dasharray="5 4" points="229,475 240,521 263,568"/><circle cx="229" cy="475" r="16" fill="#82375c"/><text x="229" y="480" fill="white">D1</text><circle cx="240" cy="521" r="16" fill="#82375c"/><text x="240" y="526" fill="white">D2</text><circle cx="263" cy="568" r="16" fill="#82375c"/><text x="263" y="573" fill="white">D3</text>
+<polyline fill="none" stroke="#575c1c" stroke-width="4" stroke-dasharray="5 4" points="91,32 145,80 33,118"/><circle cx="91" cy="32" r="16" fill="#575c1c"/><text x="91" y="37" fill="white">E1</text><circle cx="145" cy="80" r="16" fill="#575c1c"/><text x="145" y="85" fill="white">E2</text><circle cx="33" cy="118" r="16" fill="#575c1c"/><text x="33" y="123" fill="white">E3</text>
+</g></svg>
+<nav id="routes"><strong>Satu rute per hari</strong>
+<a href="#A" style="color:#844721">A · Budaya / Denpasar<br/>4–6 jam</a>
+<a href="#B" style="color:#136553">B · Ekologi / Sanur<br/>3–5 jam</a>
+<a href="#C" style="color:#22598a">C · Pesisir / Kuta → Seminyak<br/>3–5 jam</a>
+<a href="#D" style="color:#82375c">D · Keluarga / Nusa Dua<br/>5–7 jam</a>
+<a href="#E" style="color:#575c1c">E · Pedesaan / Tabanan · Mengwi<br/>9–12 jam</a>
+<small>Skema tanpa skala. Garis menunjukkan urutan, bukan jalur navigasi.</small></nav>
+</div>
+<p>Waktu di bawah adalah anggaran dalam menit. Angka pertama untuk perjalanan dari Kuta atau titik sebelumnya, angka kedua untuk kunjungan. Total termasuk jeda dan pulang. Cek lalu lintas hari itu. Untuk jalan mandiri gratis, pilih C dan kembali berjalan kaki lewat akses umum saat masih terang. Tambahkan waktu untuk perjalanan balik. Parkir dan layanan bisa berbayar.</p>
+<section id="A"><h2>A · Denpasar</h2><p>Untuk pencinta sejarah kota. Pastikan museum buka sebelum memesan mobil. Jika tutup, cukup jelajahi lapangan dan tepinya.</p><h3>A1 · Museum Bali</h3><small>35–75 menit perjalanan · 60–90 menit kunjungan</small><p>Mobil pagi. Beli tiket di loket dan pilih satu benda untuk ditelusuri motifnya.</p>
+<h3>A2 · Lapangan Puputan Badung</h3><small>5–10 menit perjalanan · 25–40 menit kunjungan</small><p>Jalan kaki menjelang siang. Masuk bebas saat terbuka. Amati batas lapangan dari bawah pohon.</p>
+<h3>A3 · Patung Catur Muka</h3><small>5–10 menit perjalanan · 10–15 menit kunjungan</small><p>Jalan ke tepi utara sebelum makan siang. Lihat dari trotoar tanpa tiket. Jangan menyeberang ke bundaran.</p><p><b>Mobil kembali ke Kuta · 35–80 menit.</b> Sisihkan waktu makan di pusat kota.</p><a href="https://denpasartourism.com/id/article/mengenal-bali-dari-museum-tertua">Museum Bali</a> · <a href="https://denpasartourism.com/id/destination/puputan-badung">Puputan</a> · <a href="https://denpasartourism.com/id/article/patung-catur-muka">Catur Muka</a></section>
+<section id="B"><h2>B · Sanur</h2><p>Untuk pengamat pesisir. Ikuti jalur darat ke selatan. Tak perlu tur atau reservasi pantai. Saat air tinggi, bandingkan garis sampah alami dari jalur kering.</p><h3>B1 · Pantai Segara Ayu</h3><small>35–70 menit perjalanan · 20–30 menit kunjungan</small><p>Mobil pagi. Amati posisi perahu dan batas pasir basah tanpa menghalangi nelayan.</p>
+<h3>B2 · Pantai Sindhu</h3><small>5–15 menit perjalanan · 20–30 menit kunjungan</small><p>Berjalan pagi. Cari jejak air di pasir tanpa memindahkan kerang.</p>
+<h3>B3 · Pantai Karang</h3><small>15–30 menit perjalanan · 25–40 menit kunjungan</small><p>Berjalan sebelum terik. Amati perubahan warna perairan dangkal dari darat. Hindari menginjak padang lamun.</p><p><b>Mobil kembali ke Kuta · 35–75 menit.</b> Jika jalur tertutup, akhiri di Sindhu. Ketiga pantai bisa dinikmati tanpa menyewa alat.</p><a href="https://ebooks.denpasartourism.com/pantai-segara-ayu/">Segara Ayu</a> · <a href="https://denpasartourism.com/en/article/pantai-sindhu">Sindhu</a> · <a href="https://denpasartourism.com/id/article/pantai-karang">Karang</a></section>
+<section id="C"><h2>C · Kuta → Seminyak</h2><p>Untuk pejalan kaki. Mulai pagi atau cukup awal agar selesai sebelum gelap. Gunakan akses umum tanpa paket wisata atau reservasi.</p><h3>C1 · Pantai Kuta</h3><small>10–25 menit perjalanan · 20–30 menit kunjungan</small><p>Jalan dari pusat Kuta pada pagi hari ke gerbang pantai. Tentukan jalan keluar sebelum ke pasir.</p>
+<h3>C2 · Pantai Legian</h3><small>30–50 menit perjalanan · 20–35 menit kunjungan</small><p>Berjalan ke utara selagi sejuk. Beristirahat di akses Padma dan cek pasang.</p>
+<h3>C3 · Pantai Double Six</h3><small>20–35 menit perjalanan · 20–40 menit kunjungan</small><p>Jalan lanjut menjelang siang bila lintasan kering. Cari titik jemput di jalan umum.</p><p><b>Mobil kembali ke Kuta · 25–60 menit.</b> Jika ombak mencapai batas pantai, keluar lebih awal di Legian. Jangan memutar lewat hotel.</p><a href="https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/kuta">Kuta</a> · <a href="https://www.indonesia.travel/id/id/destination/bali-nusa-tenggara/bali/pantai-seminyak">Seminyak</a> · <a href="/pantai-kuta">Pantai Kuta</a> · <a href="/pantai-legian">Pantai Legian</a></section>
+<section id="D"><h2>D · Nusa Dua</h2><p>Untuk anak yang perlu jeda. Cek jam dan tiket museum langsung. Tanyakan jadwal lebih dulu bila ingin kelas seni.</p><h3>D1 · Museum Pasifika</h3><small>35–70 menit perjalanan · 45–75 menit kunjungan</small><p>Mobil pagi. Beli tiket, lalu ajak anak mencari warna yang sama di dua lukisan.</p>
+<h3>D2 · Bali Collection</h3><small>5–15 menit perjalanan · 45–75 menit kunjungan</small><p>Jalan menjelang siang. Istirahat tanpa kewajiban belanja. Makan dibayar terpisah.</p>
+<h3>D3 · Pantai Mengiat</h3><small>15–30 menit perjalanan · 30–45 menit kunjungan</small><p>Jalan setelah makan jika teduh atau naik mobil singkat. Pilih akses umum, tanpa menyewa kursi.</p><p><b>Mobil kembali ke Kuta · 40–90 menit.</b> Batalkan pantai saat panas. Sepakati titik jemput di luar pertokoan.</p><a href="https://www.museum-pasifika.com/">Museum Pasifika</a> · <a href="https://itdc.co.id/destination/thenusadua">ITDC</a></section>
+<section id="E"><h2>E · Tabanan · Mengwi</h2><p>Untuk sehari penuh. Atur mobil pulang pergi sebelum berangkat dan sepakati biaya tunggu. Setiap lokasi memiliki tiket tersendiri.</p><h3>E1 · Jatiluwih</h3><small>90–150 menit perjalanan · 75–105 menit kunjungan</small><p>Mobil pagi sekali ke loket sawah. Pilih jalur pendek bertanda dan beri jalan kepada petani.</p>
+<h3>E2 · Pura Taman Ayun</h3><small>60–90 menit perjalanan · 40–60 menit kunjungan</small><p>Mobil menjelang siang ke Mengwi. Ikuti batas pengunjung dan lihat parit dari luar ruang ibadah.</p>
+<h3>E3 · Tanah Lot</h3><small>40–75 menit perjalanan · 40–60 menit kunjungan</small><p>Mobil sore. Lihat pantai dari titik pandang darat yang dibuka petugas. Jangan menyeberangi air.</p><p><b>Mobil kembali ke Kuta · 60–120 menit.</b> Jika makan siang terlambat atau hujan deras, pulang dari Mengwi. Hindari hari penerbangan.</p><a href="https://jatiluwih.id/ticket-counter-service/">Jatiluwih</a> · <a href="https://www.indonesia.travel/id/en/destination/bali-nusa-tenggara/bali/pura-taman-ayun">Taman Ayun</a> · <a href="https://www.indonesia.travel/id/id/destination/bali-nusa-tenggara/bali/tanah-lot">Tanah Lot</a></section>
+<h2>Sebelum berangkat</h2>
+<p>Pada musim hujan, utamakan museum dan cek prakiraan BMKG. Saat Nyepi, ikuti pembatasan setempat. Kenakan kain dan selendang bila diminta di pura dan beri ruang untuk upacara.</p>
+<p>Gunakan taksi resmi di bandara. Simpan lokasi jemput dan salinan paspor, visa bila diperlukan, serta polis asuransi secara luring. Bawa uang rupiah kecil untuk parkir dan tanyakan penerimaan kartu. Siapkan data seluler dan adaptor tipe C atau F. Periksa biaya layanan sebelum memberi tip.</p>
+<p>Di pantai, ikuti Balawista. Bendera merah berarti jangan masuk air. Bila ragu atau tanpa pengawasan, tetap di darat. Dampingi anak dan jaga tas jauh dari tepi jalan. Polisi dapat dihubungi di 110.</p>
+<p><a href="https://www.ngurahrai-airport.co.id/en/public-transport/index">Ngurah Rai</a> · <a href="https://www.bmkg.go.id/cuaca/prakiraan-cuaca/51.03">BMKG</a> · <a href="https://dispar.badungkab.go.id/berita/43664-survey-pengadaan-kebutuhan-balawista-di-kuta">Balawista</a> · <a href="https://tribratanews.bali.polri.go.id/layanan/call-center-110/">Polri</a> · <a href="https://www.smartraveller.gov.au/destinations/asia/indonesia">Smartraveller</a> · <a href="https://www.indonesia.travel/id/en/general-information/plugs-electricity">Indonesia Travel</a> · <a href="/keamanan-perjalanan-bali">Keamanan perjalanan</a></p>
+<h2>Pertanyaan umum</h2>
+<h3>Hanya punya dua jam?</h3><p>Pilih Pantai Kuta saja. Sisakan waktu untuk berjalan kembali ke penginapan.</p>
+<h3>Perlu menyewa mobil?</h3><p>Rute C bisa dimulai dengan berjalan kaki. Untuk Sanur, pesan kendaraan ke Segara Ayu dan pulang dari Karang.</p>
+<h3>Bisa bersama anak saat hujan?</h3><p>Pilih museum di Nusa Dua dan makan siang. Tunggu di dalam ruangan jika ada petir.</p>
+<h3>Apakah monumen termasuk rute?</h3><p>Tidak. Monumen adalah ruang untuk mengenang dan memberi penghormatan.</p>
+<a href="#routes">↑ Pilih rute</a>
+</main>
+</body>
+</html>
+<style>
+body{background:#faf8f2;color:#202e29;font:1.1rem/1.6 system-ui;margin:0}
+main{max-width:46rem;margin:auto;padding:2rem 5vw;overflow-wrap:anywhere}
+h1,h2{font:normal clamp(2rem,5vw,3.5rem)/1.12 Georgia,serif}
+h2{font-size:2rem}
+h3{margin-bottom:0}
+small{color:#475649}
+a{color:#185c58;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #aa4610}
+section,.key{border-top:1px solid #bebbb0;padding:1.5rem 0}
+.key{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem}
+svg{width:100%;max-width:23rem;margin:auto}
+nav a{display:block;padding:.7rem 0;font-weight:600}
+@media(max-width:620px){.key{grid-template-columns:1fr}}
+</style>
